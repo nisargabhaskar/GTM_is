@@ -1,0 +1,115 @@
+CUSTOMER FEEDBACK COLLECTION — Q1 2025
+Product: Dataflow Pro (B2B SaaS, data pipeline & analytics platform)
+Collected from: Support tickets, G2 reviews, sales call notes, NPS surveys
+
+================================================================================
+SUPPORT TICKETS
+================================================================================
+
+Ticket #7741 | Priority: Critical | Segment: Enterprise
+"We have 3 data engineers spending 4+ hours a week just babysitting pipeline failures.
+The alerting is useless — we get 200 noise alerts for every real issue. We almost
+missed a production incident last Tuesday because it was buried. This is costing us
+real money and I'm going to escalate to leadership if it doesn't improve."
+
+Ticket #7803 | Priority: High | Segment: Mid-market
+"The Snowflake connector keeps dropping connections after ~45 minutes. We've tried
+everything your docs suggest. Your support team took 6 days to respond. By the time
+they did, we'd already built a workaround ourselves. Not acceptable for a paid plan."
+
+Ticket #7856 | Priority: Medium | Segment: SMB
+"Setup was way harder than advertised. The 'quick start' guide assumes you already
+know what a DAG is. I'm a data analyst, not an engineer. We need better onboarding
+for non-technical users."
+
+Ticket #7901 | Priority: High | Segment: Enterprise
+"We need SOC 2 Type II compliance documentation for our security review. Our legal
+team has been waiting 3 weeks. We cannot expand our contract without this. Please
+escalate immediately."
+
+================================================================================
+G2 / CAPTERRA REVIEWS
+================================================================================
+
+★★★★★ — Reviewed by: Head of Data, FinTech company (201-500 employees)
+"Once you get past the setup, this product is genuinely excellent. Our pipeline
+reliability went from 87% to 99.4% in two months. The lineage visualization alone
+saves us hours of debugging. Renewing without question."
+
+★★★☆☆ — Reviewed by: Data Engineer, E-commerce (51-200 employees)
+"The core product works but feels like it was built for engineers only. Our business
+analysts can't use it without help. Competitors are moving toward self-serve BI and
+Dataflow Pro is falling behind on that front. Also the pricing model is confusing —
+we were hit with overage charges we didn't expect."
+
+★★☆☆☆ — Reviewed by: CTO, SaaS startup (11-50 employees)
+"Switched from Airbyte. Honestly considering switching back. Promised enterprise
+features aren't there yet — role-based access control is half-baked, audit logs
+are missing entirely. For a tool touching our production data, this is a red flag."
+
+★★★★☆ — Reviewed by: Analytics Manager, Healthcare (500-1000 employees)
+"Great product overall. My one frustration: there's no native dbt integration. We
+have to maintain a clunky workaround. Everyone I talk to in the data community uses
+dbt — why isn't this built in yet? Fix this and I'll give you 5 stars."
+
+================================================================================
+SALES CALL NOTES
+================================================================================
+
+Call: Meridian Capital — Enterprise prospect, 800 employees, Financial Services
+Contact: VP of Engineering
+"We evaluated you alongside [Competitor A] and [Competitor B]. Your pipeline
+reliability metrics are better. The sticking point is security — we need private
+cloud deployment and your team couldn't give us a clear answer on the roadmap.
+That's a dealbreaker for us until it's resolved."
+
+Call: RetailCo — Mid-market prospect, 300 employees, E-commerce
+Contact: Director of Data
+"We're currently doing everything in spreadsheets. I know we need to modernize.
+Your demo was impressive but honestly I'm worried my team won't be able to use it.
+Do you have a managed onboarding service? That would probably close the deal for us."
+
+Call: NovaMed — Lost deal, Healthcare, 1200 employees
+Reason lost: "Went with [Competitor] because they had a dedicated implementation
+team and HIPAA compliance documentation ready to go. Our legal team loved that
+they could sign BAA on day one. We'd consider coming back if you close those gaps."
+
+================================================================================
+NPS SURVEY RESPONSES — Net Score: 31
+================================================================================
+
+Score: 9 | Role: Senior Data Engineer
+"Pipeline reliability is the best I've used. Team loves it."
+
+Score: 8 | Role: Analytics Lead
+"Love the lineage features. Hate the pricing surprises. Be more transparent."
+
+Score: 4 | Role: CTO
+"Too complex, too expensive for what we get at our scale. Likely churning at renewal."
+
+Score: 6 | Role: Data Analyst
+"Useful once set up. Setup nearly killed us. Needs a non-engineer mode."
+
+Score: 3 | Role: VP Engineering
+"Security features are 18 months behind where we need them. Hard to recommend internally."
+
+Score: 9 | Role: Head of Data Platform
+"Best pipeline observability on the market. Worth every penny at our scale."
+
+Score: 7 | Role: Data Engineering Manager
+"Good core product. Needs better integrations — dbt, Fivetran, Monte Carlo."
+
+================================================================================
+CHURN INTERVIEW — ExitCo (churned after 8 months)
+================================================================================
+
+Interviewer notes:
+Primary churn reason: Moved to a competitor with a self-serve analytics layer.
+"Our business stakeholders started asking for dashboards and we kept having to
+proxy everything through the data team. The business wanted independence. Dataflow
+Pro is a great engineers' tool but it created a bottleneck. We needed something
+the whole company could use, not just the data team."
+
+Secondary reason: Unexpected cost scaling.
+"At 10 pipelines it was fine. At 50 pipelines the cost was 4x what we budgeted.
+The pricing calculator on your website was misleading. We felt tricked."
